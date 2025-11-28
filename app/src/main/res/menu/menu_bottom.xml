@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Menú de navegación inferior con tres secciones principales -->
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Opción para ir a la pantalla de inicio -->
+    <item
+        android:id="@+id/nav_inicio"
+        android:icon="@drawable/casa"
+        android:title="Inicio" />
+
+    <!-- Opción para acceder a la lista de logros -->
+    <item
+        android:id="@+id/nav_logros"
+        android:icon="@drawable/logro"
+        android:title="Logros" />
+
+    <!-- Opción para abrir la wiki externa del juego -->
+    <item
+        android:id="@+id/nav_wiki"
+        android:icon="@drawable/wiki"
+        android:title="Wiki" />
+</menu>

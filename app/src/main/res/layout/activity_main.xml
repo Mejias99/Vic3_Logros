@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Contenedor principal vertical que organiza la interfaz general de MainActivity -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <!-- ScrollView para hacer toda la vista desplazable si el contenido excede el alto -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <!-- Contenedor interno vertical con todo el contenido de la pantalla -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Separador visual superior de color oscuro -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="32dp"
+                android:background="#1C2B3A" />
+
+            <!-- Menú superior: saludo con insignia y botón de ajustes -->
+            <LinearLayout
+                android:id="@+id/headerMenu"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp"
+                android:gravity="center_vertical"
+                android:background="#1C2B3A">
+
+                <!-- Contenedor con insignia del usuario y texto de saludo -->
+                <LinearLayout
+                    android:id="@+id/layoutPerfil"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal"
+                    android:gravity="start|center_vertical">
+
+                    <!-- Icono para acceder a la pantalla de ajustes -->
+                    <ImageView
+                        android:id="@+id/ivHeaderInsignia"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:src="@drawable/ic_launcher_foreground"
+                        android:layout_marginEnd="8dp"
+                        android:scaleType="centerCrop"
+                        android:contentDescription="Insignia" />
+
+                    <!-- Texto que indica el progreso general de logros -->
+                    <TextView
+                        android:id="@+id/tvHeaderSaludo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hola, "
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white" />
+                </LinearLayout>
+
+                <!-- Icono para acceder a la pantalla de ajustes -->
+                <ImageView
+                    android:id="@+id/ivAjustes"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/ajustes"
+                    android:padding="8dp"
+                    android:contentDescription="Ajustes"
+                    app:tint="@android:color/white" />
+            </LinearLayout>
+
+
+            <!-- Texto que indica el progreso general de logros -->
+            <TextView
+                android:id="@+id/tvProgresoPorcentaje"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Progreso general"
+                android:textSize="16sp" />
+
+            <!-- Barra de progreso horizontal que refleja el porcentaje completado -->
+            <ProgressBar
+                android:id="@+id/progresoLogros"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="@android:color/holo_blue_light"
+                android:layout_marginTop="16dp"/>
+
+            <!-- Texto que muestra el valor numérico del progreso -->
+            <TextView
+                android:id="@+id/tvProgresoLogros"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Progreso: 0%"
+                android:layout_marginTop="8dp"/>
+
+            <!-- Título de la sección de logros seguidos -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Logros en seguimiento"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- RecyclerView para mostrar los logros en seguimiento-->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvLogrosSeguidos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+            <!-- Título de logros completados -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Logros completados"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="8dp" />
+
+            <!-- RecyclerView para logros completados -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvLogrosCompletados"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Barra de navegación inferior para acceder a las pantallas principales -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNavigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/windowBackground"
+        app:menu="@menu/menu_bottom"
+        app:labelVisibilityMode="labeled"
+        app:itemIconTint="@color/black"
+        app:itemTextColor="@color/black"
+    />
+</LinearLayout>

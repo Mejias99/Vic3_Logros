@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">V3Logros</string>
+    <string name="insignia_usuario">Insignia del usuario</string>
+    <string name="texto_politica">
+    Tu privacidad es importante para nosotros. Esta aplicación no recopila datos personales sensibles ni comparte tu información con terceros.
+    La única información que se almacena localmente es tu nombre de usuario e insignia elegida, necesarios para el funcionamiento de la app.
+
+    No accedemos a datos biométricos, de ubicación, contactos ni contenido personal. Todos los datos se almacenan de forma segura en tu dispositivo.
+
+    Al usar esta app, aceptas esta política de privacidad. Animamos a nuestros usuarios a preocuparse por su privacidad en estos tiempos en los que muchas empresas están demostrando negligencias en este aspecto.
+</string>
+</resources>

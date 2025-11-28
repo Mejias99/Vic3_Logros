@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Vista principal de AjustesActivity, contenida en un ScrollView para permitir desplazamiento vertical -->
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Contenedor vertical principal de todos los elementos de ajustes -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:spacing="16dp">
+
+        <!-- Cambiar nombre -->
+        <TextView
+            android:text="Cambiar nombre de usuario"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="24dp" />
+
+        <!-- Campo de texto para ingresar el nuevo nombre del usuario -->
+        <EditText
+            android:id="@+id/etNuevoNombre"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nuevo nombre"
+            android:inputType="textPersonName"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:background="@android:drawable/edit_text"
+            android:minHeight="48dp"
+            android:padding="8dp" />
+
+        <!-- Botón para guardar el nuevo nombre introducido -->
+        <Button
+            android:id="@+id/btnGuardarNombre"
+            android:text="Guardar nombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Notificaciones -->
+        <TextView
+            android:text="Notificaciones"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Interruptor para activar o desactivar notificaciones -->
+        <androidx.appcompat.widget.SwitchCompat
+            android:id="@+id/switchNotificaciones"
+            android:text="Activar notificaciones"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            tools:ignore="UseSwitchCompatOrMaterialXml"
+            android:minHeight="48dp"
+            android:padding="8dp" />
+
+        <!-- Sección: Selección de modo de color (claro u oscuro) -->
+        <TextView
+            android:text="Color de la app"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- RadioGroup que contiene las dos opciones de tema visual -->
+        <RadioGroup
+            android:id="@+id/rgColores"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <!-- Opción: Modo claro -->
+            <RadioButton
+                android:id="@+id/rbClaro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:padding="8dp"
+                android:text="Claro" />
+
+            <!-- Opción: Modo oscuro -->
+            <RadioButton
+                android:id="@+id/rbOscuro"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:padding="8dp"
+                android:text="Oscuro"
+                android:textColor="?android:textColorPrimary"/>
+        </RadioGroup>
+
+        <!-- Política de privacidad -->
+        <TextView
+            android:id="@+id/tvPolitica"
+            android:text="Leer política de privacidad"
+            android:textColor="@color/purple_700"
+            android:textSize="16sp"
+            android:layout_marginTop="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        </LinearLayout>
+</ScrollView>

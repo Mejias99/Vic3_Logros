@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta horizontal que representa un logro en el perfil del usuario -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:gravity="center_vertical">
+
+    <!-- Imagen del logro a la izquierda -->
+    <ImageView
+        android:id="@+id/ivImagenLogro"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Imagen del logro" />
+
+    <!-- Columna con el título y rareza del logro a la derecha -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_marginStart="12dp"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+
+        <!-- Título -->
+        <TextView
+            android:id="@+id/tvTituloLogro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Título"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="?android:textColorPrimary" />
+
+        <!-- Rareza -->
+        <TextView
+            android:id="@+id/tvRarezaLogro"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rareza: 0"
+            android:textSize="14sp"
+            android:textColor="?android:textColorSecondary" />
+    </LinearLayout>
+</LinearLayout>

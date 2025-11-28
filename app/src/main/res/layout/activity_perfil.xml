@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Insignia del usuario -->
+    <ImageView
+        android:id="@+id/ivInsigniaPerfil"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="16dp"
+        android:contentDescription="Insignia"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:src="@drawable/insignia1" />
+
+    <!-- Nombre de usuario -->
+    <TextView
+        android:id="@+id/tvNombreUsuarioPerfil"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nombre del Usuario"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/ivInsigniaPerfil"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <!-- Estadísticas -->
+    <TextView
+        android:id="@+id/tvEstadisticas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estadísticas:"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/tvNombreUsuarioPerfil"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <!-- Texto para mostrar cuántos logros están completados -->
+    <TextView
+        android:id="@+id/tvLogrosCompletados"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Completados: 0"
+        app:layout_constraintTop_toBottomOf="@id/tvEstadisticas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+
+    <!-- Texto para mostrar cuántos logros están en seguimiento -->
+    <TextView
+        android:id="@+id/tvLogrosSeguidos"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="En seguimiento: 0"
+        app:layout_constraintTop_toBottomOf="@id/tvLogrosCompletados"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- Texto que muestra la rareza media de los logros completados -->
+    <TextView
+        android:id="@+id/tvRarezaMedia"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Rareza media: 0%"
+        app:layout_constraintTop_toBottomOf="@id/tvLogrosSeguidos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- Texto que indica cuál es el logro más raro obtenido -->
+    <TextView
+        android:id="@+id/tvLogroMasRaro"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Logro más raro: ---"
+        app:layout_constraintTop_toBottomOf="@id/tvRarezaMedia"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <!-- RecyclerView que lista visualmente los logros completados del usuario -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLogrosCompletadosPerfil"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvLogroMasRaro"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
